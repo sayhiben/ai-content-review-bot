@@ -17,11 +17,11 @@
     "audit:production": "npm audit --omit=dev --audit-level=high"
   },
   "dependencies": {
-    "canvas": "3.2.3",
-    "discord.js": "14.27.0"
+    "canvas": "3.2.5",
+    "discord.js": "14.28.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "typescript": "7.0.2"
   }
 }
